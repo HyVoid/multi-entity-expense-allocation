@@ -1,126 +1,151 @@
-# 📊 Dynamic Invoice Allocation Excel Template & Multi-Entity Cost Distribution System
-<img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/3a80f546-ec3c-47a2-a89f-c0ecc823e961" />
+# Dynamic Invoice Allocation Excel Template & Multi-Entity Cost Distribution System
 
+<img width="1920" height="790" alt="Dynamic Invoice Allocation Excel Template Overview" src="https://github.com/user-attachments/assets/3a80f546-ec3c-47a2-a89f-c0ecc823e961" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-success)
+![Platform](https://img.shields.io/badge/Platform-Excel%20%2B%20Browser%20Trial-success)
 ![Tool](https://img.shields.io/badge/Tool-Financial%20Decision%20Support-orange)
 
-Looking for a reliable **invoice allocation Excel template**? This automated **multi-entity cost distribution system** is designed to help corporate finance teams, fund administrators, and controllers seamlessly allocate supplier invoices across assets, funds, SPVs, companies, and geographies. Replace manual overhead allocation spreadsheets with a unified, rules-based engine that streamlines your month-end accounting workflows and generates audit-ready journal prep data.
+A rules-based **invoice allocation Excel template** and **multi-entity cost distribution system** built for corporate finance teams, fund administrators, real estate asset managers, and family office accountants. Allocate supplier invoices accurately across assets, funds, SPVs, operating companies, and geographies using a single centralized calculation engine—producing reconciled, audit-ready journal prep data without maintaining duplicated worksheets or manually refreshing Pivot Tables.
 
-> 🌐 **Live Web Application (Test the Allocation Engine)**  
-> [Launch Free Web-Based Invoice Allocation Calculator App (No Installation)](https://hyvoid.github.io/multi-entity-expense-allocation/)
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/multi-entity-expense-allocation/) — Explore a representative invoice allocation workflow in your browser. This experience demonstrates the core allocation logic and review flow; it does not include the full analysis capabilities, offline workbook structure, or reusable master-data sheets of the Excel workbook.
 >
-> 📥 **Downloadable Excel File (Keep Your Financial Data Secure)**  
-> [Download the Reusable Multi-Entity Cost Distribution Excel Template (.xlsx)](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator)
+> **Use the Excel workbook:** [Get the Multi-Entity Cost Distribution Excel Template (.xlsx)](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator) — Run the full offline allocation engine on your own portfolio and invoice data, with complete audit trails, validation checks, and dynamic Fund and Geography summaries.
 
 ---
 
-## Target Finance Users & Cost Allocation Scenarios: Who Needs This Spreadsheet?
+## Browser Trial vs. Excel Workbook at a Glance
 
-This section maps specific finance job titles to their most common month-end reporting scenarios, ensuring you find exactly the **expense allocation software alternative** you are searching for.
+The browser trial and the Excel workbook follow the same underlying allocation methodology—decoupling asset master data, invoice inputs, and allocation rules. The browser trial lets you walk through a representative allocation scenario online, while the downloadable `.xlsx` workbook provides the complete, reusable month-end accounting environment for real financial data.
 
-### 1. Corporate Finance Teams & Group Controllers
-- **Primary Search Intent:** *Shared expenses allocation Excel template, intercompany billing spreadsheet*
-- **Operational Scenario:** Managing centralized operating expenses that must be proportionately distributed across multiple subsidiaries, cost centers, and branch offices without rebuilding Pivot Tables every month.
-
-### 2. Private Equity & Fund Administrators
-- **Primary Search Intent:** *Fund expense allocation calculator, SPV invoice distribution spreadsheet*
-- **Operational Scenario:** Routing complex legal, audit, and management fees across various investment vehicles (SPVs) and funds based on dynamic ownership capacity or asset count methodologies.
-
-### 3. Real Estate & Infrastructure Asset Managers
-- **Primary Search Intent:** *Property portfolio cost distribution template, multi-asset accounting workflow*
-- **Operational Scenario:** Allocating shared portfolio-level maintenance and utility invoices accurately to individual operating assets while maintaining a transparent audit trail for investors.
-
-### 4. Family Office Accountants
-- **Primary Search Intent:** *Multi-entity expense tracker Excel, wealth management cost allocation*
-- **Operational Scenario:** Standardizing the workflow to distribute overhead costs across multiple family trusts and legal entities before importing the final journal entries into the central ERP system.
+| Capability / Component | Browser Trial (GitHub Pages) | Excel Workbook (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring how the allocation rules and workflow operate | Running recurring month-end cost distribution on real portfolios |
+| **Offline Use & Data Control** | Runs in browser for interactive exploration (use synthetic data only) | Runs locally in Excel; financial records stay in your own files |
+| **Save & Reuse Work** | Session-oriented trial walkthrough | Full local saving, versioned monthly closes, and reusable master data |
+| **Centralized Allocation Engine** | Representative web workflow demonstration | Full dynamic-array engine (`LET`, `FILTER`, `REDUCE`, `LAMBDA`, `SWITCH`) |
+| **Allocation Methodologies** | Illustrative methodology preview | Full switching across Asset Count, Capacity, and Ownership Capacity |
+| **VAT & Currency Configuration** | Basic demonstration | Global Settings sheet plus invoice-level VAT rate overrides |
+| **Data Health & Mapping Validation** | Basic demonstration | Automated `Unmapped Target` guard flags and input validation rules |
+| **Audit Trail (`Allocation Detail`)** | Representative output view | Complete line-by-line lineage linking Net, VAT, and Gross to source invoices |
+| **Management Reporting (`Allocation Summary`)** | Basic summary view | Dynamic Fund and Geography summaries (`UNIQUE`, `SORT`, `SUMIFS`)—no Pivot Tables |
+| **Access Route** | [Launch Browser Trial](https://hyvoid.github.io/multi-entity-expense-allocation/) | [Get the Excel Template (.xlsx)](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator) |
 
 ---
 
-## Financial Operations Pain Points & Automated Allocation Solutions
+## What It Helps You Track
 
-This toolkit acts as a bridge between raw supplier invoices and your General Ledger (GL). It translates common cost-sharing bottlenecks directly into automated spreadsheet solutions.
+This workbook bridges raw supplier invoices and General Ledger (GL) journal preparation. It maps recurring multi-entity cost-sharing bottlenecks to structured, verifiable spreadsheet outputs.
 
-| Cost Allocation Bottleneck (Pain Point) | Built-In Automated Excel Solution | Financial Impact & KPI Target |
-| :--- | :--- | :--- |
-| **Inconsistent Overhead Distribution** | **Centralized Allocation Rules Engine:** Applies standardized methodologies (Asset Count, Capacity, Ownership %) across all incoming invoices automatically. | Eliminates **intercompany billing errors** and ensures compliance with expense policies. |
-| **Lost Audit Trails in Spreadsheets** | **End-to-End Invoice Lineage:** Traces every allocated dollar back to the original supplier invoice, preserving original Net, VAT, and Gross values. | Accelerates the **month-end close process** and simplifies external auditor reviews. |
-| **Broken Pivot Tables & Manual Updates** | **Dynamic Fund & Geography Summaries:** Auto-generates management-ready cost distribution reports without requiring manual data refreshes. | Reduces time spent on **multi-entity financial reporting** and data manipulation. |
-| **Orphaned Costs & Unmapped Entities** | **Data Health & Mapping Validation:** Immediately flags missing allocation targets or unrecognized billing entities before accounting entries are exported. | Prevents **uncaptured overhead costs**, ensuring 100% cost recovery across SPVs. |
-
----
-
-## Cost Allocation Comparison: Manual Spreadsheets vs. Automated Excel Engine
-
-Avoid the most common traps in multi-entity accounting by upgrading your month-end workflow with this structured template.
-
-| Financial Reporting Workflow | Traditional Manual Spreadsheet Tracking | Automated Cost Distribution Toolkit (This Repo) |
-| :--- | :--- | :--- |
-| **Managing Multiple Legal Entities** | **Duplicated Logic:** Every legal entity or SPV requires its own calculator, creating redundant worksheets and a high risk of formula corruption. | **Single Allocation Engine:** One centralized framework automatically routes supplier invoices to the correct assets based on the selected billing entity. |
-| **Updating Portfolio Asset Structures** | **Manual Formula Expansion:** New assets require finance staff to manually drag formulas, expand ranges, and verify percentage totals. | **Dynamic Master List:** New assets are simply appended to the master table; allocation ranges and proportional splits recalculate automatically. |
-| **Journal Entry Reconciliation** | **Blind Troubleshooting:** Finance teams manually compare total distributed amounts across dozens of tabs to find a $0.01 rounding error. | **Auto-Reconciled Ledgers:** Every allocated transaction stays mathematically locked to the source invoice, guaranteeing zero-variance reconciliations. |
+| Finance Question / Cost Allocation Bottleneck | What the Workbook Handles | Output or Decision Supported |
+|---|---|---|
+| **How should shared overhead be split consistently across entities?** | **Centralized Allocation Rules Engine:** Applies one global methodology (*Asset Count*, *Capacity*, or *Ownership Capacity*) across all incoming supplier invoices from the `Settings` sheet. | Standardized intercompany billing and verifiable compliance with fund or group expense policies. |
+| **Where did each allocated line item originate?** | **End-to-End Invoice Lineage:** Preserves original invoice metadata and tracks allocated Net, VAT, and Gross amounts back to the originating supplier bill in `Allocation Detail`. | Audit-ready journal preparation records that simplify external auditor reviews and month-end closes. |
+| **How do VAT rules work when specific invoices differ from the default rate?** | **Global Rate + Invoice-Level Override:** Applies the default VAT rate from `Settings` automatically while allowing individual invoices in `Invoice Input` to specify a custom VAT rate. | Accurate tax and gross cost attribution without editing formulas per transaction. |
+| **Which funds or regions carry the heaviest cost burden this period?** | **Dynamic Fund & Geography Summaries:** Generates management-ready totals by Fund and Geography using `UNIQUE()`, `SORT()`, and `SUMIFS()` without Pivot Table refreshes. | Immediate multi-entity cost visibility for controllers, asset managers, and investors. |
+| **Are any invoices silently dropped due to misspelled or missing entities?** | **Data Health & Mapping Validation:** Cross-checks every billing entity against `Asset Import` and surfaces missing matches as explicit `⚠ Unmapped Target` warning records. | Prevents orphaned overhead costs and silent reconciliation gaps before ERP posting. |
 
 ---
 
-## How to Automate Multi-Entity Cost Distribution in 4 Steps (Quick Start Tutorial)
+## Quick Start Workflow
 
-Stop manually calculating pro-rata splits. Follow this operational sequence to establish a reliable, audit-ready expense allocation cycle:
+Follow four sequential steps to move from raw accounting exports to reconciled, GL-ready allocation summaries:
 
-### Step 1: Configure Your Cost Allocation Rules (System Setup)
-Open the **Settings** sheet to define the global parameters that control your financial distribution:
-- Set your default VAT rate and regional currency symbol.
-- Choose your primary *Allocation Basis* (e.g., Asset Count, Physical Capacity, or Ownership Capacity).
-- *Feature Check:* These parameters become the single source of truth, eliminating formula inconsistencies across sheets.
+1. **Configure Global Allocation Rules (`Settings`)**
+   Define the workbook's single source of truth: set your default VAT rate, currency symbol, and primary *Allocation Basis* (*Asset Count*, *Capacity*, or *Ownership Capacity*). Updating a parameter here recalculates the entire workbook automatically.
+2. **Import Master Data and Supplier Invoices (`Asset Import` & `Invoice Input`)**
+   Paste your portfolio asset register (including entity mapping, ownership percentages, and physical capacity) into `Asset Import`, and paste raw supplier bills from ERP exports or CSV files into `Invoice Input`. Dynamic ranges expand automatically as rows are added.
+3. **Audit Distributed Lines and Mapping Health (`Allocation Detail` & `Allocation Summary`)**
+   Review the auto-generated line-level breakdown in `Allocation Detail` and rolled-up Fund and Geography totals in `Allocation Summary`. Check for any `⚠ Unmapped Target` flags to resolve entity naming mismatches before closing the period.
+4. **Reconcile Totals and Export GL Journal Prep Data**
+   Confirm that allocated Net, VAT, and Gross totals tie back to the original supplier invoices with zero variance, then export the structured allocation lines for import into your central ERP or accounting platform.
 
-### Step 2: Import ERP/Accounting Source Data (Data Entry)
-Drop your latest portfolio data into the **Asset Import** and paste supplier bills into **Invoice Input**:
-- Data can be pasted directly from accounting software exports, ERP reports, or basic CSV files—no restructuring required.
-- The workbook automatically expands to absorb new rows.
-
-### Step 3: Audit Invoice Distribution Summaries (Reconciliation)
-Switch to the **Allocation Detail** or **Allocation Summary** dashboards:
-- Every invoice is automatically distributed according to your predefined methodology.
-- Verify the *Data Health Checks* to ensure no unmapped entities or missing billing rules are blocking your cost routing.
-
-### Step 4: Export GL Journal Entries & Secure Your Template
-Generate your final, finance-ready allocation summary. You can now easily export these calculated lines into your main accounting platform.
-
-👉 **Ready to standardize your month-end allocation workflow?**  
-Test your allocation scenarios in the free web calculator above. Once you see how it streamlines your data, **[Download the Reusable Multi-Entity Cost Distribution Excel Template here](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator)**. Set your parameters once, drop in your monthly data, and get unlimited, offline, secure allocations for your business forever.
+> **Browser trial vs. workbook scope:** You can try the core allocation concept—testing how rules split sample invoice costs across entities—in the [interactive browser trial](https://hyvoid.github.io/multi-entity-expense-allocation/). Managing full asset registers, pasting monthly ERP invoice exports, auditing invoice-level VAT overrides, and generating reusable Fund and Geography summaries require the Excel workbook (`.xlsx`).
 
 ---
 
-## The Business Logic & Methodology: How We Solve Expense Allocation
+## The Business Logic & Methodology
 
-This toolkit is built upon core management accounting principles. It is not just a collection of VLOOKUPs, but a structured methodology to solve real-world multi-entity billing problems:
+This system is built on three management accounting principles:
 
-1. **Decoupling Source Data from Calculation Logic:** The fundamental flaw in most finance spreadsheets is mixing raw data entry with calculation formulas. This tool separates the two. You paste raw invoices (the "What") and asset lists (the "Where") into isolated layers, while the engine strictly handles the distribution (the "How") based on your rules.
-2. **Pro-Rata & Activity-Based Costing (ABC) Readiness:** Whether you are allocating software licenses equally by *Asset Count* or distributing warehouse rent by *Square Footage Capacity*, the tool translates physical operational realities into precise financial ratios, ensuring equitable cost-sharing across joint ventures or SPVs.
-3. **Immutable Audit Trails for Compliance:** In fund administration and corporate finance, *how* a number was calculated is as important as the number itself. This framework ensures that every distributed fraction of a cost retains a direct, verifiable link back to the original supplier invoice, satisfying auditor requirements and internal control standards.
+1. **Decoupling Source Data from Calculation Logic:** Raw supplier invoices (the *What*) and asset master registers (the *Where*) live in isolated input layers, while a centralized engine handles the distribution (the *How*).
+2. **Pro-Rata & Activity-Based Costing (ABC) Readiness:** Physical or economic drivers—such as asset count, operational capacity, or ownership-weighted capacity—translate directly into proportional financial ratios.
+3. **Immutable Audit Trails:** Every allocated fraction retains a direct, traceable link to its source invoice's Net, VAT, and Gross amounts to satisfy internal controls and external audit reviews.
 
-## About The Builder
+### The Industry Logic Behind Multi-Entity Invoice Allocation (and 3 Costly Blind Spots)
 
-I build lightweight Excel and browser-based decision-support tools for operational finance problems that involve too many moving parts to manage reliably by memory alone.
+> **Operational Principle:** Cost allocation logic belongs in one centralized rules engine—not scattered across entity-specific tabs—and every invoice dollar must reconcile visibly to either a valid asset or an explicit exception.
 
-Rather than creating bloated enterprise systems, I focus on reusable analytical frameworks that answer one practical question:
+Even experienced finance teams regularly run into three structural traps when managing multi-entity overhead in spreadsheets:
 
-**"What information needs to be visible in one place to make the next financial decision confidently?"**
+#### 1. Worksheet Proliferation (Copying Entity-Specific Tabs)
+- **What happens in practice:** A new SPV or operating company is acquired, so someone duplicates an existing allocation worksheet to get through month-end quickly.
+- **Why the common approach fails:** Calculation logic becomes embedded inside separate tabs. Months later, when VAT handling or an allocation rule changes, only some tabs get updated—leaving the organization running conflicting versions of its own methodology.
+- **The consequence:** Inconsistent intercompany charges, fragile workbooks, and tedious multi-tab audits.
+- **How this workbook addresses it:** One dynamic-array `Allocation Engine` processes all billing entities simultaneously. Adding a new company only requires appending rows to `Asset Import`—never duplicating formulas or tabs.
 
-This Dynamic Invoice Allocation Toolkit is a direct reflection of that philosophy—turning a stressful, repetitive month-end accounting chore into a predictable, repeatable workflow.
+#### 2. Equal-Split Distortion (Assuming Equal Allocation Is Always Fair)
+- **What happens in practice:** Shared maintenance, management, or advisory invoices are divided equally across all assets under an operating company.
+- **Why the common approach fails:** Equal splits ignore operational scale and economic ownership. For example, consider an illustrative **£240,000** annual maintenance invoice across four solar assets with ownership capacities of **60 MW, 30 MW, 20 MW, and 10 MW** (120 MW total). An equal split charges **£60,000** to every asset—understating the 60 MW asset (which economically carries **50%**, or **£120,000**) while tripling the charge on the 10 MW asset (economically **8.33%**, or **£20,000**).
+- **The consequence:** Distorted asset-level margins, misstated SPV profitability, and disputes during investor or partner reviews.
+- **How this workbook addresses it:** The `Settings` sheet lets you switch dynamically between *Asset Count*, *Capacity*, and *Ownership Capacity* via a `SWITCH()` selector without altering downstream reporting tabs.
+
+#### 3. Silent Lookup Failures (Assuming Imported Data Is Always Complete)
+- **What happens in practice:** Invoices are pasted from an ERP export where one supplier bill carries a slightly misspelled billing entity or references a newly formed SPV not yet added to the master table.
+- **Why the common approach fails:** Standard lookup spreadsheets return empty results or omit unmatched rows from Pivot Tables. Management summaries still look visually clean while part of the invoice pool quietly disappears.
+- **The consequence:** Uncaptured overhead costs, understated expenses in entity P&Ls, and painful post-close variances.
+- **How this workbook addresses it:** Before allocation lines are finalized, `FILTER()` validates entity membership against `Asset Import`. Unrecognized entities generate an explicit **`⚠ Unmapped Target`** record so missing master-data relationships are corrected prior to financial posting.
+
+### Why Understanding Pro-Rata Allocation Is Easy — But Applying It Manually Breaks Down
+
+Dividing one invoice by four percentages takes seconds. The challenge appears during recurring month-end closes when multiple operational variables shift at the same time:
+
+| Interacting Factor | What Goes Wrong in a Manual / DIY Spreadsheet | How This Workbook Handles It |
+|---|---|---|
+| **Changing Portfolio Structure** | Adding or divesting an asset forces manual formula dragging, range edits, and re-checking that ratios sum to 100%. | `Asset Import` acts as a dynamic master table; `FILTER()` and dynamic spill arrays automatically recalculate denominators and splits. |
+| **Switching Allocation Bases** | Moving from equal split to capacity- or ownership-weighted allocation requires rewriting formulas across multiple columns or tabs. | A single `Settings` parameter drives a `SWITCH()` block inside `Allocation Engine`, updating every allocated line consistently. |
+| **Mixed VAT / Tax Treatments** | Hardcoding tax rates into invoice rows leads to missed overrides or stale default rates across periods. | `Invoice Input` applies the global default VAT rate from `Settings` automatically while honoring invoice-specific overrides when entered. |
+| **Entity Naming Drift** | Minor spelling discrepancies between ERP exports and master lists cause silent lookup blanks and unallocated spend. | Missing matches trigger an explicit `⚠ Unmapped Target` warning row rather than dropping the invoice silently. |
+| **Multi-Dimensional Rollups** | Rebuilding or refreshing Pivot Tables by Fund and Geography introduces stale caches or broken reference ranges. | `Allocation Summary` dynamically builds sorted Fund and Geography lists with `UNIQUE()`, `SORT()`, and `SUMIFS()`—updating live on recalculation. |
+| **Line-to-Invoice Reconciliation** | Tracing a $0.01 rounding discrepancy or verifying total allocated gross spend across dozens of tabs becomes manual detective work. | Every allocated row stays mathematically tied to its source invoice's Net, VAT, and Gross amounts in `Allocation Detail`. |
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+Manual spreadsheets can work for a single static entity with a handful of bills. Once multiple SPVs, funds, or changing asset structures are involved, structural differences matter:
+
+| Real-World Month-End Challenge | Common DIY / Manual Spreadsheet Approach | How This Workbook Handles It |
+|---|---|---|
+| **Managing Multiple Legal Entities** | Separate tabs or copied calculators per SPV, requiring manual synchronization whenever rules change. | One centralized `Allocation Engine` routes every supplier invoice to matching assets based on the billing entity. |
+| **Updating Portfolio Asset Lists** | Manually inserting rows, expanding sum ranges, and checking percentage totals before running allocations. | Append new assets to `Asset Import`; ownership capacities and proportional splits recalculate automatically. |
+| **Reconciling Journal Prep Totals** | Cross-checking distributed amounts across separate tabs and manually hunting for unallocated invoices. | Auto-reconciled `Allocation Detail` and `Allocation Summary` outputs keep every line locked to source invoice totals, with explicit unmapped-entity flags. |
+| **Audit & Review Traceability** | Reviewers inspect pasted values or fragmented lookup chains across multiple sheets. | Isolated input sheets feed one transparent formula engine, preserving full invoice-to-asset lineage from input to summary. |
+
+---
+
+## Who Uses This Workbook & Supported Scenarios
+
+### Intended Users & Workflows
+
+- **Corporate Finance Teams & Group Controllers:** Distribute centralized operating expenses and shared services across subsidiaries, cost centers, and operating entities for consistent intercompany billing without rebuilding Pivot Tables each month.
+- **Private Equity & Fund Administrators:** Route legal, audit, advisory, and management fees across investment vehicles (SPVs) and funds using asset count, physical capacity, or ownership-weighted methodologies.
+- **Real Estate & Infrastructure Asset Managers:** Allocate portfolio-level maintenance, insurance, and utility invoices across operating properties or renewable energy assets while maintaining an investor-ready audit trail.
+- **Family Office Accountants:** Standardize overhead distribution across family trusts and holding entities prior to preparing monthly ERP journal entries.
+
+### Scope & Boundaries
+
+- **What this workbook supports:** Multi-entity expense and supplier invoice allocation, configurable pro-rata rules (Asset Count, Capacity, Ownership Capacity), global VAT with invoice-level overrides, unmapped-entity exception flagging, and dynamic Fund/Geography reporting for journal preparation.
+- **What is outside scope:** This workbook is a spreadsheet-based allocation and journal-prep tool. It is not a direct ERP API integration, an accounts-payable approval system, or a multi-currency FX translation/revaluation subledger (all invoices in a single run are evaluated under the configured workbook currency).
 
 ---
 
 ## Technical Details
 
 <details>
-<summary><strong>For technical reviewers, Excel practitioners, and collaborators</strong></summary>
+<summary><strong>Click to expand: Workbook architecture, worked example, formula reference, and validation rules</strong></summary>
 
----
+### Workbook Architecture
 
-## Workbook Architecture
-
-The workbook follows a strict separation between inputs, calculation logic, validation, and reporting.
+The Excel workbook enforces a strict separation between user guidance, configuration, master data, transaction inputs, calculation logic, and reporting outputs.
 
 ```text
                 User Guidance
@@ -145,18 +170,18 @@ The workbook follows a strict separation between inputs, calculation logic, vali
 ```
 
 | Layer | Worksheet | Primary Responsibility |
-|--------|-----------|------------------------|
-| Guidance | Instructions | Operating procedures and troubleshooting |
-| Configuration | Settings | VAT, currency, allocation methodology |
-| Master Data | Asset Import | Single source of truth for asset metadata |
-| Transaction Input | Invoice Input | Supplier invoice entry |
-| Calculation | Allocation Engine | Dynamic invoice distribution engine |
-| Detailed Output | Allocation Detail | Auditable allocation records |
-| Decision Support | Allocation Summary | Fund and Geography reporting |
+|---|---|---|
+| Guidance | `Instructions` | Operating procedures and troubleshooting guidance |
+| Configuration | `Settings` | Default VAT rate, currency symbol, and global allocation methodology |
+| Master Data | `Asset Import` | Single source of truth for asset metadata, entity mapping, ownership %, and capacity |
+| Transaction Input | `Invoice Input` | Raw supplier invoice entry and optional invoice-level VAT overrides |
+| Calculation | `Allocation Engine` | Dynamic-array invoice distribution engine |
+| Detailed Output | `Allocation Detail` | Line-by-line auditable allocation records tied to source invoices |
+| Decision Support | `Allocation Summary` | Dynamic Fund and Geography reporting without Pivot Tables |
 
 ### Data Flow
 
-```
+```text
 Settings
         \
 Asset Import ---> Allocation Engine ---> Allocation Detail
@@ -164,487 +189,164 @@ Asset Import ---> Allocation Engine ---> Allocation Detail
 Invoice Input -----------------------> Allocation Summary
 ```
 
-Validation occurs before reporting.
-
-Invoices cannot be successfully allocated unless the billing entity exists inside the asset master table.
+Validation runs before reporting: invoices cannot be allocated to assets unless the billing entity exists in `Asset Import`.
 
 ---
 
-## Three Traps That Catch Even Experienced Finance Teams
+### Worked Example (Illustrative Scenario)
 
-### Trap 1 — Copying Entity-Specific Allocation Worksheets
+A renewable energy investment manager receives an annual maintenance invoice totaling **£240,000** before VAT, billed to the operating company overseeing four solar assets. **Ownership Capacity** is selected in `Settings`.
 
-**Decision**
+**Asset Master (`Asset Import`):**
 
-A new operating company is added.
+| Asset | Ownership Capacity (MW) | Calculated Ratio | Allocated Net |
+|---|---:|---:|---:|
+| Asset A | 60 | 50.00% | £120,000 |
+| Asset B | 30 | 25.00% | £60,000 |
+| Asset C | 20 | 16.67% | £40,000 |
+| Asset D | 10 | 8.33% | £20,000 |
+| **Total** | **120** | **100.00%** | **£240,000** |
 
-A copy of an existing allocation worksheet is created.
-
-| Traditional Approach | Allocation Framework |
-|----------------------|----------------------|
-| Duplicate worksheet | Reuse one allocation engine |
-| Duplicate formulas | Dynamic arrays expand automatically |
-| Maintain multiple logic copies | Maintain one calculation model |
-
-The copied workbook initially produces the correct numbers.
-
-Several months later, allocation rules change.
-
-Only some worksheets receive the updated formulas.
-
-The organization now operates multiple versions of the same allocation methodology.
-
-### Why the reasoning fails
-
-The analytical model is embedded inside duplicated worksheets instead of centralized business rules.
-
-### Correct approach
-
-Maintain one allocation engine.
-
-Only asset master data and allocation parameters change.
-
-Calculation logic never needs to be duplicated.
-
-<details>
-<summary>Formula principles</summary>
-
-- LET()
-- FILTER()
-- REDUCE()
-- LAMBDA()
-- Dynamic Spill Arrays
-
-One formula generates the complete allocation table.
-
-</details>
+VAT is calculated using either the invoice-specific override or the global VAT rate from `Settings`. The resulting rows immediately feed `Allocation Detail` and `Allocation Summary` (by Fund and Geography) while preserving full lineage back to the original supplier invoice.
 
 ---
 
-### Trap 2 — Assuming Equal Allocation Is Always Fair
+### Formula Reference
 
-**Decision**
+#### Settings & Configuration
+- **Default VAT Rate:** Referenced by `Invoice Input` and `Allocation Engine`. Applied whenever an invoice leaves the override column blank:
+  ```excel
+  IF(VAT_Override="", Default_VAT_Rate, VAT_Override)
+  ```
+- **Default Allocation Basis:** Drives a dynamic `SWITCH()` selector supporting `Asset Count`, `Capacity`, and `Ownership Capacity` without modifying downstream formulas.
 
-Every asset receives an equal percentage of operating costs.
+#### Asset Import
+- **Ownership Capacity:** Multiplies Ownership % (`G`) by Capacity (`H`) dynamically as rows are added:
+  ```excel
+  =IF(A2:A100000="","",G2:G100000*H2:H100000)
+  ```
 
-| Equal Split | Capacity-Based Allocation |
-|--------------|--------------------------|
-| 25% | Capacity Share |
-| Ignores asset scale | Reflects operational exposure |
+#### Invoice Input
+- **Taxable Net:**
+  ```excel
+  =IF(A2:A100000="","",E2:E100000*F2:F100000)
+  ```
+- **VAT Amount** (honors invoice-level VAT override in column `H`, falling back to `Settings!$B$4`):
+  ```excel
+  =IF(A2:A100000="","",I2:I100000*IF(H2:H100000="",Settings!$B$4,H2:H100000))
+  ```
+- **Gross Amount:**
+  ```excel
+  =IF(A2:A100000="","",I2:I100000+J2:J100000)
+  ```
 
-Example:
+#### Allocation Engine
+Implemented as a single dynamic-array formula using modern Excel functions:
 
-Four assets receive identical maintenance charges.
+| Function | Role in the Engine |
+|---|---|
+| `LET` | Defines intermediate variables for readability and performance |
+| `FILTER` | Matches assets belonging to the selected billing entity |
+| `REDUCE` | Iterates across every active imported invoice |
+| `LAMBDA` | Encapsulates reusable row-level allocation logic |
+| `SWITCH` | Selects the configured allocation methodology dynamically |
+| `MAKEARRAY` | Generates proportional allocation rows automatically |
+| `HSTACK` / `VSTACK` | Assembles output columns and stacks invoice allocation blocks |
 
-One asset represents 60 MW.
+**Ratio Calculations:**
+- **Asset Count:** `1 / Number of Matching Assets`
+- **Capacity:** `Asset Capacity / Total Matching Capacity`
+- **Ownership Capacity:** `Asset Ownership Capacity / Total Matching Ownership Capacity`
 
-Three assets represent only 10 MW each.
+Calculated ratios multiply source Net, VAT, and Gross amounts to produce reconciled allocation records.
 
-Equal allocation understates the largest operating asset while overstating smaller assets.
-
-### Correct approach
-
-Allocation methodology should reflect operational economics.
-
-The workbook supports:
-
-- Asset Count
-- Capacity
-- Ownership Capacity
-
-without changing downstream reports.
-
-<details>
-<summary>Formula principles</summary>
-
-Allocation ratios are selected dynamically through a SWITCH statement referencing the Settings sheet.
-
-</details>
-
----
-
-### Trap 3 — Believing Imported Data Is Always Complete
-
-**Decision**
-
-Invoices are allocated immediately after import.
-
-The billing entity contains a spelling inconsistency.
-
-Instead of stopping the process, many spreadsheets simply produce empty lookups.
-
-Management reports appear complete while part of the invoice remains unallocated.
-
-### Why the reasoning fails
-
-Missing master-data relationships become hidden accounting errors.
-
-### Correct approach
-
-Unknown billing entities are immediately flagged as **Unmapped Target** before financial posting.
-
-Allocation continues only after master data is corrected.
-
-<details>
-<summary>Formula principles</summary>
-
-FILTER() validates entity membership.
-
-If no matching assets exist, the engine generates an explicit warning record instead of silent calculation failures.
-
-</details>
+#### Summary Sheets
+- **Dynamic Dimensions:** `UNIQUE()`, `SORT()`, and `FILTER()` generate complete Fund and Geography reporting lists automatically.
+- **Totals:** `SUMIFS()` aggregates Net, VAT, and Gross without requiring Pivot Tables.
 
 ---
 
-## Example Scenario
-
-A renewable energy investment manager receives a supplier invoice for annual maintenance totaling **£240,000** before VAT.
-
-The invoice is assigned to the operating company responsible for four solar assets.
-
-The allocation methodology selected in **Settings** is **Ownership Capacity**.
-
-The asset master contains the following ownership capacities:
-
-| Asset | Ownership Capacity (MW) |
-|-------|-------------------------:|
-| Asset A | 60 |
-| Asset B | 30 |
-| Asset C | 20 |
-| Asset D | 10 |
-
-Total ownership capacity equals **120 MW**.
-
-The allocation engine automatically calculates proportional allocation ratios of **50%**, **25%**, **16.67%**, and **8.33%**.
-
-Instead of allocating £60,000 equally to each asset, the workbook distributes costs according to actual economic ownership:
-
-| Asset | Allocated Net |
-|-------|--------------:|
-| Asset A | £120,000 |
-| Asset B | £60,000 |
-| Asset C | £40,000 |
-| Asset D | £20,000 |
-
-VAT is calculated automatically using either the invoice-specific override or the global VAT setting.
-
-The resulting allocation table immediately updates Fund and Geography summaries while preserving complete traceability back to the original supplier invoice.
-
-This approach improves cost attribution, reduces manual reconciliation, and produces allocation records suitable for accounting review and ERP import.
-
-## Formula Reference
-
-<details>
-<summary><strong>Settings & Configuration</strong></summary>
-
-### Default VAT Rate
-
-**Purpose**
-
-Provides the default VAT rate whenever an invoice does not specify an invoice-specific override.
-
-**Referenced by**
-
-- Invoice Input
-- Allocation Engine
-
-**Logic**
-
-```excel
-IF(VAT Override="", Default VAT Rate, VAT Override)
-```
-
----
-
-### Default Allocation Basis
-
-**Purpose**
-
-Defines the allocation methodology applied across the entire workbook.
-
-Supported options:
-
-- Asset Count
-- Capacity
-- Ownership Capacity
-
-The Allocation Engine references this parameter dynamically, allowing the allocation methodology to change without modifying any formulas.
-
-</details>
-
----
-
-<details>
-<summary><strong>Asset Import</strong></summary>
-
-### Ownership Capacity
-
-**Purpose**
-
-Calculates the effective ownership capacity used by proportional allocation.
-
-**Formula**
-
-```excel
-=IF(A2:A100000="","",G2:G100000*H2:H100000)
-```
-
-Where:
-
-- G = Ownership %
-- H = Capacity (MW)
-
-The calculation automatically expands as additional assets are imported.
-
-</details>
-
----
-
-<details>
-<summary><strong>Invoice Input</strong></summary>
-
-### Taxable Net
-
-```excel
-=IF(A2:A100000="","",E2:E100000*F2:F100000)
-```
-
-Calculates invoice value before VAT.
-
----
-
-### VAT Amount
-
-```excel
-=IF(
-A2:A100000="",
-"",
-I2:I100000*
-IF(
-H2:H100000="",
-Settings!$B$4,
-H2:H100000
-)
-)
-```
-
-Uses the invoice-specific VAT rate whenever available.
-
-Otherwise the global VAT parameter is applied.
-
----
-
-### Gross Amount
-
-```excel
-=IF(A2:A100000="","",I2:I100000+J2:J100000)
-```
-
-Produces the accounting-ready gross invoice amount.
-
-</details>
-
----
-
-<details>
-<summary><strong>Allocation Engine</strong></summary>
-
-The Allocation Engine is intentionally implemented as a single dynamic-array formula.
-
-Major Excel functions include:
-
-| Function | Purpose |
-|----------|----------|
-| LET | Variable definition and improved readability |
-| FILTER | Match assets belonging to the selected billing entity |
-| REDUCE | Iterate through every imported invoice |
-| LAMBDA | Reusable row-level allocation logic |
-| SWITCH | Select allocation methodology dynamically |
-| MAKEARRAY | Generate allocation rows automatically |
-| HSTACK | Assemble output columns |
-| VSTACK | Append invoice allocation blocks |
-
-Allocation ratios are generated according to the configured methodology:
-
-### Asset Count
-
-```text
-Allocation Ratio = 1 ÷ Number of Matching Assets
-```
-
----
-
-### Capacity
-
-```text
-Allocation Ratio
-
-=
-
-Asset Capacity
-
-/
-
-Total Capacity
-```
-
----
-
-### Ownership Capacity
-
-```text
-Allocation Ratio
-
-=
-
-Ownership Capacity
-
-/
-
-Total Ownership Capacity
-```
-
-The resulting allocation ratios are multiplied by:
-
-- Net Amount
-- VAT
-- Gross Amount
-
-to generate fully reconciled allocation records.
-
-</details>
-
----
-
-<details>
-<summary><strong>Summary Sheets</strong></summary>
-
-### Dynamic Fund List
-
-Uses:
-
-```excel
-UNIQUE()
-SORT()
-FILTER()
-```
-
-to generate the complete Fund dimension automatically.
-
----
-
-### Dynamic Geography List
-
-Uses the same pattern to generate all reporting regions automatically.
-
----
-
-### Summary Totals
-
-Generated through:
-
-```excel
-SUMIFS()
-```
-
-for
-
-- Net
-- VAT
-- Gross
-
-without Pivot Tables.
-
-</details>
-
----
-
-## Validation Rules
-
-| Field | Validation Rule | Error Behavior |
-|--------|-----------------|----------------|
-| Invoice Number | Cannot be blank for active records | Row ignored |
+### Validation Rules & Automatic Guard Conditions
+
+| Field | Validation Rule | Error / Guard Behavior |
+|---|---|---|
+| Invoice Number | Cannot be blank for active records | Blank row ignored |
 | Invoice Date | Must be a valid Excel date | User correction required |
-| Quantity | Must be numeric and ≥ 0 | Calculation prevented |
+| Quantity | Must be numeric and `>= 0` | Calculation prevented |
 | Unit Price | Must be numeric | Calculation prevented |
-| Allocation Target | Must match an existing Company to Invoice | Warning record generated |
-| VAT Override | Blank or valid percentage | Falls back to Default VAT |
-| Company to Invoice | Must exist in Asset Import | Allocation blocked |
+| Allocation Target | Must match an existing `Company to Invoice` | Warning record generated (`⚠ Unmapped Target`) |
+| VAT Override | Blank or valid percentage | Falls back to Default VAT rate |
+| Company to Invoice | Must exist in `Asset Import` | Allocation blocked / flagged |
 | Ownership % | Between 0% and 100% | Invalid values excluded |
-| Capacity | Must be positive | Capacity allocation unavailable |
-| Ownership Capacity | Formula-generated only | Protected column |
+| Capacity | Must be positive (`> 0`) | Capacity allocation unavailable |
+| Ownership Capacity | Formula-generated only | Protected calculated column |
 | Default VAT Rate | Between 0% and 100% | Configuration warning |
-| Allocation Basis | Asset Count / Capacity / Ownership Capacity | Defaults to Asset Count |
+| Allocation Basis | `Asset Count` / `Capacity` / `Ownership Capacity` | Defaults to `Asset Count` |
 
-### Automatic Guard Conditions
+**Automatic Guard Conditions:**
+- Empty invoice rows and empty asset rows are ignored automatically.
+- Unrecognized billing entities generate an explicit **`⚠ Unmapped Target`** record instead of failing silently.
+- Dynamic spill arrays expand automatically without manually copying formulas.
+- Summary dashboards refresh automatically upon workbook recalculation, reconciling back to originating invoice totals.
 
-- Empty invoice rows are ignored.
-- Empty asset rows are ignored.
-- Unknown billing entities generate an **⚠ Unmapped Target** record.
-- Dynamic arrays expand automatically without copied formulas.
-- Summary reports refresh automatically after recalculation.
-- All allocated Net, VAT, and Gross totals reconcile back to their originating invoice.
+### Browser Trial Scope Note
+
+The GitHub Pages deployment (`https://hyvoid.github.io/multi-entity-expense-allocation/`) is a browser-based interactive walkthrough designed to demonstrate how allocation rules distribute sample invoices. It is intentionally scoped as a trial experience and does not replicate the full multi-sheet Excel architecture, dynamic-array workbook formulas, or local file management of the `.xlsx` template.
 
 </details>
 
 ---
 
-## Other Tools in This Series
+## Questions, Feedback & Ongoing Product Updates
 
-These workbooks follow the same design philosophy: lightweight analytical frameworks that simplify recurring operational decisions without replacing enterprise systems.
+This product is maintained and improved through practical use and user feedback. If you use the workbook or explore the browser trial, you can ask questions, suggest workflow improvements, report issues, or follow product updates through the links below:
 
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition still create equity value after renovation and operating assumptions? — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on their entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which operational commitments will create a cash problem in the next twelve weeks? — Connect Shopify sales bank transactions advertising spend and inventory purchasing into a unified cash flow decision framework.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed in the business this period and which products or keywords drove the change? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are actually profitable after all manufacturing costs are allocated and which are destroying margin? — Allocate factory labor utilities overhead and material costs to every SKU for true unit manufacturing economics.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies? — Reconstruct true order-level profitability by reconciling sales payouts shipping costs payment fees and marketplace commissions across multi-channel e-commerce operations.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after all ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are actually profitable after all costs, fees, and currency conversion? — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are actually profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is actually owed today after years of transfers and accrued interest? — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated? — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become a bankable investment? — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier to stay competitive and profitable? — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for? — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions to expose SKU-level net margin.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close? — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled? — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a trustworthy monthly P&L.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/multi-entity-expense-allocation/issues) *(include the workbook version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy reminder: Use synthetic or adequately de-identified data only when reporting issues or asking questions. Do not publish raw workbooks, supplier invoices, legal entity identifiers, fund or SPV details, tax IDs, bank details, audit workpapers, credentials, or confidential journal entries in public GitHub issues or discussions. For browser-based trials, do not infer data storage or retention behavior from the interface alone—use synthetic data when testing.*
 
 ---
 
-## Questions, Feedback & Product Updates
+## About Theseus Workshop
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-## Privacy & Data Handling Notice
+- **Get this tool:** [Multi-Entity Cost Distribution Excel Template](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+### Companion Tools
 
-Do not publish supplier invoices, legal entity identifiers, fund / SPV details, tax IDs, bank details, audit workpapers, or confidential journal entries. Use synthetic invoice IDs and fictional entities.
+Explore related tools that support adjacent corporate finance, fund administration, and multi-entity accounting decisions:
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allocate shared corporate expenses across individual operating units while preserving source transactions and reconciling unit-level margins to company totals.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Track multi-participant investment pool ownership continuously using NAV-based unit accounting.
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Forecast integrated income statement, balance sheet, and cash flow scenarios by linking revenue, operating expenses, working capital, and debt.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast future cash liquidity and working-capital pressure under changing operational and financial assumptions.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate property assets across multiple valuation methodologies alongside tax and capital expenditure assumptions.
+
+---
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
+The documentation, repository assets, and browser trial source files in this repository are licensed under the **Apache License 2.0**. See the `LICENSE` file in this repository for the complete license text.
 
-You are free to use, modify, and distribute this workbook in accordance with the terms of the Apache License 2.0.
+Please check the `LICENSE` file and the [Theseus Workshop product page](https://www.theseusworkshop.com/l/vooco?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=invoice-allocation-calculator) for the applicable terms governing any downloaded `.xlsx` workbook package.
 
-See the `LICENSE` file for the complete license text.
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your month-end cost allocation and financial reporting clearer, smoother, and more rewarding.
