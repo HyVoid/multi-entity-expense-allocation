@@ -303,7 +303,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/multi-entity-expense-allocation/issues) *(include the workbook version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/multi-entity-expense-allocation/issues/new?template=bug-report.yml) *(include the workbook version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy reminder: Use synthetic or adequately de-identified data only when reporting issues or asking questions. Do not publish raw workbooks, supplier invoices, legal entity identifiers, fund or SPV details, tax IDs, bank details, audit workpapers, credentials, or confidential journal entries in public GitHub issues or discussions. For browser-based trials, do not infer data storage or retention behavior from the interface alone—use synthetic data when testing.*
