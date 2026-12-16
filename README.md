@@ -325,9 +325,9 @@ Explore related tools that support adjacent corporate finance, fund administrati
 
 - **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allocate shared corporate expenses across individual operating units while preserving source transactions and reconciling unit-level margins to company totals.
 - **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Track multi-participant investment pool ownership continuously using NAV-based unit accounting.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Forecast integrated income statement, balance sheet, and cash flow scenarios by linking revenue, operating expenses, working capital, and debt.
+- **[3-statement-financial-forecast](https://github.com/HyVoid/3-statement-financial-forecast)** — Forecast integrated income statement, balance sheet, and cash flow scenarios by linking revenue, operating expenses, working capital, and debt.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast future cash liquidity and working-capital pressure under changing operational and financial assumptions.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate property assets across multiple valuation methodologies alongside tax and capital expenditure assumptions.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Evaluate property assets across multiple valuation methodologies alongside tax and capital expenditure assumptions.
 
 ---
 
